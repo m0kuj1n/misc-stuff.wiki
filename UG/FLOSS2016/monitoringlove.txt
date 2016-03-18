@@ -1,0 +1,69 @@
+# MonitoringSucks to MonitoringLove
+Kris Buytaert
+
+Talk about state of Open Source monitoring tools
+Monitoring is usually an afterthought
+Lot of bloated all-in-one tools (Java agents etc)
+Some "open Core" rather than "open Source" e.g. ZenOSS
+\#monitoringsucks movement sub devops movement
+Why monitoring sucks:
+Manual config
+Not in sync with reality
+Hosts only
+Services sometimes
+Applications never
+
+\#monitoringlove - Sensu
+
+What we want:
+Small, well-suited components that can be combined - UNIX Philosophy
+Collect stuff,
+Transport centrally
+Store
+Analyze
+Act/Alert
+Visualize
+
+Sensu- awesome for non static environments
+Scaling a clustered RabbbitMQ?
+Cloud?
+
+Automation of sensu
+Common monitoring profiles across e.g. many tomcats/apaches
+Definition of done- in production and monitors
+Measure usage of allplication
+e.g. CollectD
+Graphite
+Dashboards- grafana
+Hitting limits- new engines InfluxDB/Cyanite
+Add more metadata (Metrics 2.0)
+Add events
+Create information of of all this data
+Big data
+Machine Learning
+Riemann- distributed top
+Config written on Clojure
+Prometheus
+Log files
+ELK stack
+Kibana can build dashboards based on logs (not metrics)
+Output from logstash- send back to graphite via statsd
+Keep patterns not specifics
+Application Performance Monitoring?
+Packetbeat- traffic flow through network
+Is all the data you care about suitable for Elasticssearch?
+Alerting/Detecting failure
+Icinga
+Sensu- Cloud-style
+Prometheus- Metric-based
+Waking you up 
+Flapjack- flapjack.io monitoring notification routing + event processing
+OpenDuty (vs Pagerduty)
+Duty Management
+Aggregating
+Dashing
+
+False positives much lesss these days
+
+
+
