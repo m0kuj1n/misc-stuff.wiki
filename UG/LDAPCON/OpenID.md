@@ -1,21 +1,12 @@
-# OpenID Connect
+# Improvements in LDAP Protocol
 
-Like OpenID but for younger people!
+Many LDAP requests have bad TCP packet utilisation
+Nagle altorightm improces TCP eff at expense of latency
+Async mode increase TCP eff for requests (not responses)
 
-OpenID
+Improvement- queue length control
 
-Built on top of OAuth 2.0
 
-New flow: Hybrid
-New scope: openid
-New endpoint: UserInfo
-Javascript Secuirty
-JOSE- Javascript Object Signing + Encrpyiont
-JWT- JSON Web Token
-
-OpenSource Implementations
-OpenAM, simpleSAMLPHP, LL:NG
-Hook into Shibboleth (SAML 2.0)
 
 
 
